@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <link href="stylePageGoogle.css" rel="stylesheet"> <!--faire le lien entre le css et le html-->
+    </head>
+
+    <body>
+        <h1>
+            Lien et images
+        </h1>
+
+        <a id="lienWiki" href="https://fr.wikipedia.org/wiki/Formule_1">La page principale de Wikipédia</a>
+
+        <br></br> <!--retour à la ligne-->
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1200px-Google_2015_logo.svg.png" width="300" height="100" alt="Logo Google" class="google">
+
+
+
+        <hr> <!--faire une ligne-->
+
+
+
+        <h1>
+            Des éléments !
+        </h1>
+
+        <input type="text" name="texte" id="texte1">
+
+        <br></br>
+        
+        <label>
+        <input type="radio" name="choix" id="choix1" value="valeur1">
+            Choix N°1
+        </label>
+
+        <label>
+        <input type="radio" name="choix" id="choix2" value="valeur2">
+            Choix N°2
+        </label>
+
+        <label>
+        <input type="radio" name="choix" id="choix3" value="valeur3">
+            Choix N°3
+        </label>
+
+        <br></br>
+
+        <label>
+            <input type="range" id="range1">Volume
+        </label>
+
+        <label for="case">Une case à cocher</label>
+        <input id="case" type="checkbox" name="choix4" value="valeur4">
+
+        <br></br>
+
+        <label for="date">Date</label>
+        <input id="date" type="date" name="date" value="date">
+
+        <br></br>
+
+        <input type="button" value="OK" id="bp1">
+
+
+
+        <hr>
+
+
+
+        <h1>
+            Barres de progression
+        </h1>
+
+        <label for="file">Téléchargement en cours : </label>
+        <progress id="file" value="50" max="100"> </progress>
+
+        <br></br>
+
+        <label for="espace_dispo">Espace disponible :</label>
+        <meter id="espace_dispo" value="0.5"></meter>
+
+        <br></br>
+
+        <input type="password" value="password" id="pwd">
+
+
+
+        <hr>
+
+
+
+        <script src="scriptPageGoogle.js"></script>
+    </body>
+</html>
